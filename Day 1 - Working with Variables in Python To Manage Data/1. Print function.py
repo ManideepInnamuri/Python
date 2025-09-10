@@ -1,0 +1,1 @@
+print("Satya\nSiva\nVenkata\nManideep")
